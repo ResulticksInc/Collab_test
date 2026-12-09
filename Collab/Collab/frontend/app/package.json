@@ -38,7 +38,7 @@
     "@tiptap/react": "^3.26.1",
     "@tiptap/starter-kit": "^3.26.1",
     "@tiptap/suggestion": "^3.26.1",
-    "dompurify": "^3.4.10",
+    "dompurify": "^3.5.0",
     "gifenc": "^1.0.3",
     "gsap": "^3.15.0",
     "livekit-client": "^2.19.1",
